@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/usagi-banner.png" width="57%" alt="Usagi chaotic cute banner"/>
+  <img src="./assets/usagi-banner.png" width="100%" alt="Usagi chaotic cute banner"/>
 </p>
 
 <h1 align="center">HII, I'M MELANY 🐰✨</h1>
